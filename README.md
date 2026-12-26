@@ -35,7 +35,7 @@ Ve a la sección **[Releases](https://github.com/Phoenixcornio21/rayo-releases/r
    - Abre `chrome://extensions` o `edge://extensions`, activa **Modo de desarrollador** y pulsa **Cargar descomprimida** seleccionando esa carpeta (o recárgala si ya estaba instalada).
 
 ### Android (`arm64-v8a`, Android 8.0+)
-1. Descarga **`Rayo_1.0.0_Android_arm64.apk`** en tu teléfono.
+1. Descarga **`Rayo_1.0.1_Android_arm64.apk`** en tu teléfono.
 2. Ábrelo desde Descargas y permite instalar apps desde esa fuente cuando Android lo solicite.
 3. Para vincular con tu PC: en Rayo Windows activa **Control remoto móvil** (Wi-Fi local, puerto `:47810`), y en Rayo Móvil entra a la pestaña **PC**, busca tu equipo en la red o ingresa la IP y el **PIN de 6 dígitos** (también puedes compartir cualquier enlace y pulsar **Enviar al PC**).
 
@@ -50,7 +50,7 @@ En **Windows (PowerShell)**:
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\Rayo_1.0.0_x64-setup.exe
-Get-FileHash -Algorithm SHA256 .\Rayo_1.0.0_Android_arm64.apk
+Get-FileHash -Algorithm SHA256 .\Rayo_1.0.1_Android_arm64.apk
 Get-Content .\SHA256SUMS.txt
 ```
 
